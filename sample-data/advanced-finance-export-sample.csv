@@ -1,0 +1,40 @@
+Date,Department,Category,Contact,Type,Amount,Budget,Status,Due Date
+2024-01-05,Sales & Marketing,Sales Revenue,Client Alpha,Revenue,145000,0,Paid,2024-01-25
+2024-01-09,Operations,Service Revenue,Client Beta,Revenue,126000,0,Paid,2024-01-29
+2024-01-12,Product Development,License Revenue,Client Gamma,Revenue,88000,0,Paid,2024-02-01
+2024-01-18,Sales & Marketing,Marketing Expense,Agency One,Expense,-69000,61000,Paid,2024-01-18
+2024-01-21,Operations,Payroll Expense,Staff Payroll,Expense,-98000,95000,Paid,2024-01-21
+2024-02-04,Technology,Software Expense,SaaS Vendor,Expense,-42000,36000,Paid,2024-02-04
+2024-02-08,Sales & Marketing,Sales Revenue,Client Delta,Revenue,156000,0,Paid,2024-02-28
+2024-02-12,Operations,Service Revenue,Client Beta,Revenue,132000,0,Paid,2024-03-03
+2024-02-17,Product Development,License Revenue,Client Gamma,Revenue,101000,0,Paid,2024-03-08
+2024-02-19,Finance,Consulting Revenue,Client Epsilon,Revenue,42000,0,Paid,2024-03-10
+2024-02-22,Sales & Marketing,Marketing Expense,Agency One,Expense,-76000,65000,Paid,2024-02-22
+2024-02-23,People,Payroll Expense,Staff Payroll,Expense,-35000,33000,Paid,2024-02-23
+2024-03-05,Sales & Marketing,Sales Revenue,Client Alpha,Revenue,172000,0,Paid,2024-03-25
+2024-03-07,Operations,Service Revenue,Client Zeta,Revenue,149000,0,Overdue,2024-03-21
+2024-03-10,Product Development,License Revenue,Client Gamma,Revenue,116000,0,Paid,2024-03-30
+2024-03-14,Technology,Implementation Revenue,Client Eta,Revenue,64000,0,Paid,2024-04-03
+2024-03-20,Operations,Payroll Expense,Staff Payroll,Expense,-107000,98000,Paid,2024-03-20
+2024-03-22,Administration,Rent Expense,Property Group,Expense,-29000,28000,Paid,2024-03-22
+2024-04-04,Sales & Marketing,Sales Revenue,Client Alpha,Revenue,191000,0,Paid,2024-04-24
+2024-04-07,Operations,Service Revenue,Client Beta,Revenue,161000,0,Paid,2024-04-27
+2024-04-11,Product Development,License Revenue,Client Theta,Revenue,129000,0,Paid,2024-05-01
+2024-04-15,Finance,Consulting Revenue,Client Iota,Revenue,58000,0,Overdue,2024-04-29
+2024-04-17,Sales & Marketing,Marketing Expense,Agency One,Expense,-88000,69000,Paid,2024-04-17
+2024-04-23,Technology,Software Expense,SaaS Vendor,Expense,-52000,39000,Paid,2024-04-23
+2024-05-03,Sales & Marketing,Sales Revenue,Client Delta,Revenue,206000,0,Paid,2024-05-23
+2024-05-06,Operations,Service Revenue,Client Zeta,Revenue,178000,0,Paid,2024-05-26
+2024-05-09,Product Development,License Revenue,Client Gamma,Revenue,151000,0,Paid,2024-05-29
+2024-05-12,Technology,Implementation Revenue,Client Eta,Revenue,93000,0,Paid,2024-06-01
+2024-05-16,Sales & Marketing,Marketing Expense,Agency Two,Expense,-104000,76000,Paid,2024-05-16
+2024-05-21,People,Payroll Expense,Staff Payroll,Expense,-41000,35000,Paid,2024-05-21
+2024-06-03,Sales & Marketing,Sales Revenue,Client Alpha,Revenue,232000,0,Paid,2024-06-23
+2024-06-05,Operations,Service Revenue,Client Beta,Revenue,192000,0,Paid,2024-06-25
+2024-06-08,Product Development,License Revenue,Client Theta,Revenue,174000,0,Paid,2024-06-28
+2024-06-11,Technology,Implementation Revenue,Client Eta,Revenue,109000,0,Paid,2024-07-01
+2024-06-14,Finance,Consulting Revenue,Client Epsilon,Revenue,72000,0,Paid,2024-07-04
+2024-06-18,Sales & Marketing,Marketing Expense,Agency Two,Expense,-116000,82000,Paid,2024-06-18
+2024-06-20,Operations,Payroll Expense,Staff Payroll,Expense,-118000,104000,Paid,2024-06-20
+2024-06-22,Technology,Software Expense,SaaS Vendor,Expense,-61000,42000,Paid,2024-06-22
+2024-06-24,Administration,Rent Expense,Property Group,Expense,-31000,28500,Paid,2024-06-24
